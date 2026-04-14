@@ -1,0 +1,6 @@
+node_modules/
+.codex-logs/
+**/node_modules/
+**/.codex-logs/
+backend/database/*.db
+frontend/dist/

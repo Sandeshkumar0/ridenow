@@ -1,0 +1,5 @@
+node_modules/
+backend/database/rentals.db
+frontend/dist/
+npm-debug.log*
+.DS_Store
